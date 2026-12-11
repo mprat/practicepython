@@ -9,9 +9,7 @@ Local installation
 Linux:
 
 ```
-sudo apt-get install ruby ruby-dev
-sudo gem install bundler
-sudo gem install jekyll
+sudo apt install ruby-bundler
 ```
 
 To build locally using Jekyll
