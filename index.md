@@ -25,5 +25,3 @@ Welcome to Practice Python! There are over {{ site.categories.exercise.size | di
 </div>
 
 {% include exercises.md %}
-
-<div>Impact-Site-Verification: d8175b58-0b62-4f76-b1a9-eb5f26bbc55e</div>
