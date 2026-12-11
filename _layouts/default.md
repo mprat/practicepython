@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 <head>
+	<meta name='impact-site-verification' value='d8175b58-0b62-4f76-b1a9-eb5f26bbc55e'>
 	<title>{{ page.title }}</title>
 	<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=0.8">
 	<meta name="author" content="Michele Pratusevich, michele.pratusevich@gmail.com">
 	<meta charset="UTF-8">
-	<meta name='impact-site-verification' value='d8175b58-0b62-4f76-b1a9-eb5f26bbc55e'>
 	<link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/css/main.css">
 	<link rel="shortcut icon" type="image/png" href="{{ site.baseurl }}/favicon.png">
 
